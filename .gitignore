@@ -1,0 +1,30 @@
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales de editores
+.vscode/
+.idea/
+*.swp
+*.tmp
+*.log
+
+# Archivos de compilación y paquetes que no deben agregarse por accidente
+build/
+dist/
+*.apk
+*.aab
+*.ipa
+
+# Secretos, certificados y credenciales: nunca versionarlos
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+*.cer
+*.p8
+google-services.json
+GoogleService-Info.plist
